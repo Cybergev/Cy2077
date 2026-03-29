@@ -1,0 +1,31 @@
+Items.$(instance):
+    $instances:
+        - { instance: Base_Achilles_Constant_Stats }
+        - { instance: Base_Achilles_Nash_Technical_Stats_inline6 }
+        - { instance: Base_Achilles_Nash_Constant_Stats }
+    statModifiers:
+       - !append
+        $type: ConstantStatModifier
+        statType: BaseStats.FullAutoOnFullCharge
+        modifierType: Additive
+        value: 1
+
+Items.$(instance):
+    $instances:
+        - { instance: Base_Achilles_Technical_Stats_inline2 }
+        - { instance: Base_Achilles_Nash_Technical_Stats_inline6 }
+    value: 30
+
+Items.$(instance):
+    $instances:
+        - { instance: Base_Tech_Precision_Sniper_Rifle_NoAttachments_Blueprint_inline3 }
+        - { instance: Collectible_Tech_Precision_Sniper_Rifle_NoMuzzle_Blueprint }
+    childElements:
+    - !prepend Items.ScopeElement
+
+Items.$(instance):
+    $instances:
+        - { instance: Preset_Achilles_Nash }
+        - { instance: Preset_Achilles_Nash_Epic }
+        - { instance: Preset_Achilles_Nash_Legendary }
+    blueprint: Items.Iconic_Ranged_Weapon_NoMuzzle_Blueprint

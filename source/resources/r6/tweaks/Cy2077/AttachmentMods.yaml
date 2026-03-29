@@ -1,0 +1,439 @@
+# RangedMod======================================================
+
+#ARSMGLMGMOD1-"BIGMAG"#
+#BONUS#==========
+Items.ARSMGLMGMod1_Base_inline0:
+  value: 0.10
+#BONUS#==========
+#PENALTY#==========
+Items.ARSMGLMGMod1_Base_inline2:
+  value: 0.25
+#PENALTY#==========
+#ARSMGLMGMOD1-"BIGMAG"#
+
+#CHIMERASMARTMOD-"HACKTOMY"#
+#BONUS#==========
+Items.$(instance):
+  $instances:
+    - { instance: ChimeraSmartMod_inline12 }
+    - { instance: ChimeraSmartMod_inline6 }
+    - { instance: ChimeraSmartMod_inline9 }
+    - { instance: ChimeraSmartMod_inline15 }
+    - { instance: ChimeraSmartMod_inline18 }
+    - { instance: ChimeraSmartMod_inline21 }
+    - { instance: ChimeraSmartMod_inline24 }
+    - { instance: ChimeraSmartMod_inline27 }
+    - { instance: ChimeraSmartMod_inline30 }
+    - { instance: ChimeraSmartMod_inline33 }
+    - { instance: ChimeraSmartMod_inline36 }
+    - { instance: ChimeraSmartMod_inline39 }
+  uploadChance: 0.25
+#BONUS#==========
+#PENALTY#==========
+#PENALTY#==========
+#CHIMERASMARTMOD-"HACKTOMY"#
+
+#TECHMOD3-"SUPERCHARGER"#
+#BONUS#==========
+Items.TechMod3_Base_inline0:
+  value: 10
+Items.TechMod3_Base_inline1:
+  modifierType: AdditiveMultiplier
+  value: 1
+#BONUS#==========
+#PENALTY#==========
+Items.TechMod3_Base_inline3:
+  value: -0.25
+#PENALTY#==========
+#TECHMOD3-"SUPERCHARGER"#
+
+#POWERMOD1-"PYRO"#
+#BONUS#==========
+Items.PowerMod1_Base_inline0:
+  value: 10
+Items.PowerMod1_Base_inline1:
+  modifierType: AdditiveMultiplier
+  opSymbol: '*'
+  refObject: Self
+  refStat: BaseStats.BurningApplicationRate
+  statType: BaseStats.BurningApplicationRate
+  $type: gamedataCombinedStatModifier_Record
+  value: 1
+Items.PowerMod1_Base_inline2:
+  value: 0.5
+Items.PowerMod1_Base_inline4:
+  value: 0
+Items.PowerMod1_Base_inline5:
+  value: 0.5
+#BONUS#==========
+#PENALTY#==========
+#PENALTY#==========
+#POWERMOD1-"PYRO"#
+
+#RangedMod3-""#
+#BONUS#==========
+Items.RangedMod3_Base_inline0:
+  value: 10
+Items.RangedMod3_Base_inline1:
+  modifierType: AdditiveMultiplier
+  value: 1
+#BONUS#==========
+#PENALTY#==========
+#PENALTY#==========
+#RangedMod3-""#
+
+#SmartMod1-"HEADHOPPER"#
+#BONUS#==========
+Items.SmartMod1_Base_inline0:
+  modifierType: Additive
+  statType: BaseStats.SmartGunTrackMultipleEntitiesInADS
+  $type: gamedataConstantStatModifier_Record
+  value: 3
+Items.SmartMod1_Base_inline1:
+  modifierType: Additive
+  statType: BaseStats.SmartGunAdsMaxLockedTargets
+  $type: gamedataConstantStatModifier_Record
+  value: 1
+Items.SmartMod1_Base_inline3:
+  modifierType: Additive
+  statType: BaseStats.HeadshotDamageMultiplier
+  $type: gamedataConstantStatModifier_Record
+  value: 0.25
+Items.SmartMod1_Legendary_inline0:
+  modifierType: Additive
+  statType: BaseStats.SmartGunAdsMaxLockedTargets
+  $type: gamedataConstantStatModifier_Record
+  value: 2
+Items.SmartMod1_Legendary_inline1:
+  modifierType: Additive
+  statType: BaseStats.HeadshotDamageMultiplier
+  $type: gamedataConstantStatModifier_Record
+  value: 0.25
+#BONUS#==========
+#PENALTY#==========
+#PENALTY#==========
+#SmartMod1-"HEADHOPPER"#
+
+#SmartMod2-"GAMBITEER"#
+#BONUS#==========
+Items.SmartMod2_Base_inline1:
+  value: 10
+Items.SmartMod2_Base_inline2:
+  modifierType: AdditiveMultiplier
+  value: 1
+Items.SmartMod2_Base_inline2:
+  modifierType: AdditiveMultiplier
+  value: 1
+#BONUS#==========
+#PENALTY#==========
+Items.SmartMod2_Base_inline0:
+  value: -0.05
+Items.SmartMod2_Base_inline6:
+  floatValues:
+    - 5
+#PENALTY#==========
+#SmartMod2-"GAMBITEER"#
+
+#SmartMod3-"PANORAMA"#
+#BONUS#==========
+Items.SmartMod3_Base_inline1:
+  modifierType: AdditiveMultiplier
+  value: 1
+Items.SmartMod3_Base_inline11:
+  value: 0.2
+Items.SmartMod3_Base_inline12:
+  modifierType: AdditiveMultiplier
+  value: 1
+Items.SmartMod3_Base_inline13:
+  value: 0.2
+Items.SmartMod3_Base_inline14:
+  modifierType: AdditiveMultiplier
+  value: 1
+#BONUS#==========
+#PENALTY#==========
+Items.SmartMod3_Base_inline10:
+  modifierType: Additive
+  statType: BaseStats.BonusSmartGunTimeToLock
+  $type: gamedataConstantStatModifier_Record
+  value: 0.1
+#PENALTY#==========
+#SmartMod3-"PANORAMA"#
+
+#ATTACHMENTSLOTS#==========
+#RANGEDMOD#==========
+Items.$(instance):
+  $instances:
+    - { instance: ChimeraSmartMod }
+    - { instance: ARSMGLMGMod1_Base }
+    - { instance: ARSMGLMGMod1_Common }
+    - { instance: ARSMGLMGMod1_Uncommon }
+    - { instance: ARSMGLMGMod1_Rare }
+    - { instance: ARSMGLMGMod1_Epic }
+    - { instance: ARSMGLMGMod1_Legendary }
+    - { instance: ARSMGLMGMod2_Base }
+    - { instance: ARSMGLMGMod2_Common }
+    - { instance: ARSMGLMGMod2_Uncommon }
+    - { instance: ARSMGLMGMod2_Rare }
+    - { instance: ARSMGLMGMod2_Epic }
+    - { instance: ARSMGLMGMod2_Legendary }
+    - { instance: ARSMGLMGMod3_Base }
+    - { instance: ARSMGLMGMod3_Common }
+    - { instance: ARSMGLMGMod3_Uncommon }
+    - { instance: ARSMGLMGMod3_Rare }
+    - { instance: ARSMGLMGMod3_Epic }
+    - { instance: ARSMGLMGMod3_Legendary }
+    - { instance: PRSRMod1_Base }
+    - { instance: PRSRMod1_Common }
+    - { instance: PRSRMod1_Uncommon }
+    - { instance: PRSRMod1_Rare }
+    - { instance: PRSRMod1_Epic }
+    - { instance: PRSRMod1_Legendary }
+    - { instance: PRSRMod2_Base }
+    - { instance: PRSRMod2_Common }
+    - { instance: PRSRMod2_Uncommon }
+    - { instance: PRSRMod2_Rare }
+    - { instance: PRSRMod2_Epic }
+    - { instance: PRSRMod2_Legendary }
+    - { instance: PRSRMod3_Base }
+    - { instance: PRSRMod3_Common }
+    - { instance: PRSRMod3_Uncommon }
+    - { instance: PRSRMod3_Rare }
+    - { instance: PRSRMod3_Epic }
+    - { instance: PRSRMod3_Legendary }
+    - { instance: HGMod1_Base }
+    - { instance: HGMod1_Common }
+    - { instance: HGMod1_Uncommon }
+    - { instance: HGMod1_Rare }
+    - { instance: HGMod1_Epic }
+    - { instance: HGMod1_Legendary }
+    - { instance: HGMod2_Base }
+    - { instance: HGMod2_Common }
+    - { instance: HGMod2_Uncommon }
+    - { instance: HGMod2_Rare }
+    - { instance: HGMod2_Epic }
+    - { instance: HGMod2_Legendary }
+    - { instance: HGMod3_Base }
+    - { instance: HGMod3_Common }
+    - { instance: HGMod3_Uncommon }
+    - { instance: HGMod3_Rare }
+    - { instance: HGMod3_Epic }
+    - { instance: HGMod3_Legendary }
+    - { instance: PowerMod1_Base }
+    - { instance: PowerMod1_Common }
+    - { instance: PowerMod1_Uncommon }
+    - { instance: PowerMod1_Rare }
+    - { instance: PowerMod1_Epic }
+    - { instance: PowerMod1_Legendary }
+    - { instance: PowerMod2_Base }
+    - { instance: PowerMod2_Common }
+    - { instance: PowerMod2_Uncommon }
+    - { instance: PowerMod2_Rare }
+    - { instance: PowerMod2_Epic }
+    - { instance: PowerMod2_Legendary }
+    - { instance: ShotgunMod1_Base }
+    - { instance: ShotgunMod1_Common }
+    - { instance: ShotgunMod1_Uncommon }
+    - { instance: ShotgunMod1_Rare }
+    - { instance: ShotgunMod1_Epic }
+    - { instance: ShotgunMod1_Legendary }
+  itemType: ItemType.Prt_RangedMod
+  placementSlots:
+    - !append AttachmentSlots.Power_AR_SMG_LMG_WeaponMod1
+    - !append AttachmentSlots.Power_AR_SMG_LMG_WeaponMod2
+    - !append AttachmentSlots.Power_AR_SMG_LMG_WeaponMod3
+    - !append AttachmentSlots.Power_AR_SMG_LMG_WeaponMod4
+    - !append AttachmentSlots.Power_AR_SMG_LMG_WeaponMod5
+    - !append AttachmentSlots.Power_AR_SMG_LMG_WeaponMod6
+    - !append AttachmentSlots.Power_AR_SMG_LMG_WeaponMod1_Collectible
+    - !append AttachmentSlots.Power_AR_SMG_LMG_WeaponMod2_Collectible
+    - !append AttachmentSlots.Power_AR_SMG_LMG_WeaponMod3_Collectible
+    - !append AttachmentSlots.Power_AR_SMG_LMG_WeaponMod4_Collectible
+    - !append AttachmentSlots.Power_AR_SMG_LMG_WeaponMod5_Collectible
+    - !append AttachmentSlots.Power_AR_SMG_LMG_WeaponMod6_Collectible
+    - !append AttachmentSlots.Power_Handgun_WeaponMod1
+    - !append AttachmentSlots.Power_Handgun_WeaponMod2
+    - !append AttachmentSlots.Power_Handgun_WeaponMod3
+    - !append AttachmentSlots.Power_Handgun_WeaponMod4
+    - !append AttachmentSlots.Power_Handgun_WeaponMod5
+    - !append AttachmentSlots.Power_Handgun_WeaponMod6
+    - !append AttachmentSlots.Power_Handgun_WeaponMod1_Collectible
+    - !append AttachmentSlots.Power_Handgun_WeaponMod2_Collectible
+    - !append AttachmentSlots.Power_Handgun_WeaponMod3_Collectible
+    - !append AttachmentSlots.Power_Handgun_WeaponMod4_Collectible
+    - !append AttachmentSlots.Power_Handgun_WeaponMod5_Collectible
+    - !append AttachmentSlots.Power_Handgun_WeaponMod6_Collectible
+    - !append AttachmentSlots.Power_Shotgun_WeaponMod1
+    - !append AttachmentSlots.Power_Shotgun_WeaponMod2
+    - !append AttachmentSlots.Power_Shotgun_WeaponMod3
+    - !append AttachmentSlots.Power_Shotgun_WeaponMod4
+    - !append AttachmentSlots.Power_Shotgun_WeaponMod5
+    - !append AttachmentSlots.Power_Shotgun_WeaponMod6
+    - !append AttachmentSlots.Power_Shotgun_WeaponMod1_Collectible
+    - !append AttachmentSlots.Power_Shotgun_WeaponMod2_Collectible
+    - !append AttachmentSlots.Power_Shotgun_WeaponMod3_Collectible
+    - !append AttachmentSlots.Power_Shotgun_WeaponMod4_Collectible
+    - !append AttachmentSlots.Power_Shotgun_WeaponMod5_Collectible
+    - !append AttachmentSlots.Power_Shotgun_WeaponMod6_Collectible
+    - !append AttachmentSlots.Power_Precision_Sniper_Rifle_WeaponMod1
+    - !append AttachmentSlots.Power_Precision_Sniper_Rifle_WeaponMod2
+    - !append AttachmentSlots.Power_Precision_Sniper_Rifle_WeaponMod3
+    - !append AttachmentSlots.Power_Precision_Sniper_Rifle_WeaponMod4
+    - !append AttachmentSlots.Power_Precision_Sniper_Rifle_WeaponMod5
+    - !append AttachmentSlots.Power_Precision_Sniper_Rifle_WeaponMod6
+    - !append AttachmentSlots.Tech_AR_SMG_LMG_WeaponMod1
+    - !append AttachmentSlots.Tech_AR_SMG_LMG_WeaponMod2
+    - !append AttachmentSlots.Tech_AR_SMG_LMG_WeaponMod3
+    - !append AttachmentSlots.Tech_AR_SMG_LMG_WeaponMod4
+    - !append AttachmentSlots.Tech_AR_SMG_LMG_WeaponMod5
+    - !append AttachmentSlots.Tech_AR_SMG_LMG_WeaponMod6
+    - !append AttachmentSlots.Tech_Handgun_WeaponMod1
+    - !append AttachmentSlots.Tech_Handgun_WeaponMod2
+    - !append AttachmentSlots.Tech_Handgun_WeaponMod3
+    - !append AttachmentSlots.Tech_Handgun_WeaponMod4
+    - !append AttachmentSlots.Tech_Handgun_WeaponMod5
+    - !append AttachmentSlots.Tech_Handgun_WeaponMod6
+    - !append AttachmentSlots.Tech_Shotgun_WeaponMod1
+    - !append AttachmentSlots.Tech_Shotgun_WeaponMod2
+    - !append AttachmentSlots.Tech_Shotgun_WeaponMod3
+    - !append AttachmentSlots.Tech_Shotgun_WeaponMod4
+    - !append AttachmentSlots.Tech_Shotgun_WeaponMod5
+    - !append AttachmentSlots.Tech_Shotgun_WeaponMod6
+    - !append AttachmentSlots.Tech_Precision_Sniper_Rifle_WeaponMod1
+    - !append AttachmentSlots.Tech_Precision_Sniper_Rifle_WeaponMod2
+    - !append AttachmentSlots.Tech_Precision_Sniper_Rifle_WeaponMod3
+    - !append AttachmentSlots.Tech_Precision_Sniper_Rifle_WeaponMod4
+    - !append AttachmentSlots.Tech_Precision_Sniper_Rifle_WeaponMod5
+    - !append AttachmentSlots.Tech_Precision_Sniper_Rifle_WeaponMod6
+    - !append AttachmentSlots.Tech_Precision_Sniper_Rifle_WeaponMod1_Collectible
+    - !append AttachmentSlots.Tech_Precision_Sniper_Rifle_WeaponMod2_Collectible
+    - !append AttachmentSlots.Tech_Precision_Sniper_Rifle_WeaponMod3_Collectible
+    - !append AttachmentSlots.Tech_Precision_Sniper_Rifle_WeaponMod4_Collectible
+    - !append AttachmentSlots.Tech_Precision_Sniper_Rifle_WeaponMod5_Collectible
+    - !append AttachmentSlots.Tech_Precision_Sniper_Rifle_WeaponMod6_Collectible
+    - !append AttachmentSlots.Smart_AR_SMG_LMG_WeaponMod1
+    - !append AttachmentSlots.Smart_AR_SMG_LMG_WeaponMod2
+    - !append AttachmentSlots.Smart_AR_SMG_LMG_WeaponMod3
+    - !append AttachmentSlots.Smart_AR_SMG_LMG_WeaponMod4
+    - !append AttachmentSlots.Smart_AR_SMG_LMG_WeaponMod5
+    - !append AttachmentSlots.Smart_AR_SMG_LMG_WeaponMod6
+    - !append AttachmentSlots.Smart_Handgun_WeaponMod1
+    - !append AttachmentSlots.Smart_Handgun_WeaponMod2
+    - !append AttachmentSlots.Smart_Handgun_WeaponMod3
+    - !append AttachmentSlots.Smart_Handgun_WeaponMod4
+    - !append AttachmentSlots.Smart_Handgun_WeaponMod5
+    - !append AttachmentSlots.Smart_Handgun_WeaponMod6
+    - !append AttachmentSlots.Smart_Handgun_WeaponMod1_Collectible
+    - !append AttachmentSlots.Smart_Handgun_WeaponMod2_Collectible
+    - !append AttachmentSlots.Smart_Handgun_WeaponMod3_Collectible
+    - !append AttachmentSlots.Smart_Handgun_WeaponMod4_Collectible
+    - !append AttachmentSlots.Smart_Handgun_WeaponMod5_Collectible
+    - !append AttachmentSlots.Smart_Handgun_WeaponMod6_Collectible
+    - !append AttachmentSlots.Smart_Shotgun_WeaponMod1
+    - !append AttachmentSlots.Smart_Shotgun_WeaponMod2
+    - !append AttachmentSlots.Smart_Shotgun_WeaponMod3
+    - !append AttachmentSlots.Smart_Shotgun_WeaponMod4
+    - !append AttachmentSlots.Smart_Shotgun_WeaponMod5
+    - !append AttachmentSlots.Smart_Shotgun_WeaponMod6
+    - !append AttachmentSlots.Smart_Precision_Sniper_Rifle_WeaponMod1
+    - !append AttachmentSlots.Smart_Precision_Sniper_Rifle_WeaponMod2
+    - !append AttachmentSlots.Smart_Precision_Sniper_Rifle_WeaponMod3
+    - !append AttachmentSlots.Smart_Precision_Sniper_Rifle_WeaponMod4
+    - !append AttachmentSlots.Smart_Precision_Sniper_Rifle_WeaponMod5
+    - !append AttachmentSlots.Smart_Precision_Sniper_Rifle_WeaponMod6
+    - !append AttachmentSlots.Smart_Precision_Sniper_Rifle_WeaponMod1_Collectible
+    - !append AttachmentSlots.Smart_Precision_Sniper_Rifle_WeaponMod2_Collectible
+    - !append AttachmentSlots.Smart_Precision_Sniper_Rifle_WeaponMod3_Collectible
+    - !append AttachmentSlots.Smart_Precision_Sniper_Rifle_WeaponMod4_Collectible
+    - !append AttachmentSlots.Smart_Precision_Sniper_Rifle_WeaponMod5_Collectible
+    - !append AttachmentSlots.Smart_Precision_Sniper_Rifle_WeaponMod6_Collectible
+#RANGEDMOD#==========
+#POWERMOD#==========
+Items.$(instance):
+  $instances:
+    - { instance: ChimeraPowerMod }
+  itemType: ItemType.Prt_RangedMod
+  placementSlots:
+    - !append AttachmentSlots.Power_AR_SMG_LMG_WeaponMod1
+    - !append AttachmentSlots.Power_AR_SMG_LMG_WeaponMod2
+    - !append AttachmentSlots.Power_AR_SMG_LMG_WeaponMod3
+    - !append AttachmentSlots.Power_AR_SMG_LMG_WeaponMod4
+    - !append AttachmentSlots.Power_AR_SMG_LMG_WeaponMod5
+    - !append AttachmentSlots.Power_AR_SMG_LMG_WeaponMod6
+    - !append AttachmentSlots.Power_AR_SMG_LMG_WeaponMod1_Collectible
+    - !append AttachmentSlots.Power_AR_SMG_LMG_WeaponMod2_Collectible
+    - !append AttachmentSlots.Power_AR_SMG_LMG_WeaponMod3_Collectible
+    - !append AttachmentSlots.Power_AR_SMG_LMG_WeaponMod4_Collectible
+    - !append AttachmentSlots.Power_AR_SMG_LMG_WeaponMod5_Collectible
+    - !append AttachmentSlots.Power_AR_SMG_LMG_WeaponMod6_Collectible
+    - !append AttachmentSlots.Power_Handgun_WeaponMod1
+    - !append AttachmentSlots.Power_Handgun_WeaponMod2
+    - !append AttachmentSlots.Power_Handgun_WeaponMod3
+    - !append AttachmentSlots.Power_Handgun_WeaponMod4
+    - !append AttachmentSlots.Power_Handgun_WeaponMod5
+    - !append AttachmentSlots.Power_Handgun_WeaponMod6
+    - !append AttachmentSlots.Power_Handgun_WeaponMod1_Collectible
+    - !append AttachmentSlots.Power_Handgun_WeaponMod2_Collectible
+    - !append AttachmentSlots.Power_Handgun_WeaponMod3_Collectible
+    - !append AttachmentSlots.Power_Handgun_WeaponMod4_Collectible
+    - !append AttachmentSlots.Power_Handgun_WeaponMod5_Collectible
+    - !append AttachmentSlots.Power_Handgun_WeaponMod6_Collectible
+    - !append AttachmentSlots.Power_Shotgun_WeaponMod1
+    - !append AttachmentSlots.Power_Shotgun_WeaponMod2
+    - !append AttachmentSlots.Power_Shotgun_WeaponMod3
+    - !append AttachmentSlots.Power_Shotgun_WeaponMod4
+    - !append AttachmentSlots.Power_Shotgun_WeaponMod5
+    - !append AttachmentSlots.Power_Shotgun_WeaponMod6
+    - !append AttachmentSlots.Power_Shotgun_WeaponMod1_Collectible
+    - !append AttachmentSlots.Power_Shotgun_WeaponMod2_Collectible
+    - !append AttachmentSlots.Power_Shotgun_WeaponMod3_Collectible
+    - !append AttachmentSlots.Power_Shotgun_WeaponMod4_Collectible
+    - !append AttachmentSlots.Power_Shotgun_WeaponMod5_Collectible
+    - !append AttachmentSlots.Power_Shotgun_WeaponMod6_Collectible
+    - !append AttachmentSlots.Power_Precision_Sniper_Rifle_WeaponMod1
+    - !append AttachmentSlots.Power_Precision_Sniper_Rifle_WeaponMod2
+    - !append AttachmentSlots.Power_Precision_Sniper_Rifle_WeaponMod3
+    - !append AttachmentSlots.Power_Precision_Sniper_Rifle_WeaponMod4
+    - !append AttachmentSlots.Power_Precision_Sniper_Rifle_WeaponMod5
+    - !append AttachmentSlots.Power_Precision_Sniper_Rifle_WeaponMod6
+#POWERMOD#==========
+#TECHMOD#==========
+Items.$(instance):
+  $instances:
+    - { instance: ChimeraPowerMod }
+  itemType: ItemType.Prt_RangedMod
+  placementSlots:
+    - !append AttachmentSlots.Tech_AR_SMG_LMG_WeaponMod1
+    - !append AttachmentSlots.Tech_AR_SMG_LMG_WeaponMod2
+    - !append AttachmentSlots.Tech_AR_SMG_LMG_WeaponMod3
+    - !append AttachmentSlots.Tech_AR_SMG_LMG_WeaponMod4
+    - !append AttachmentSlots.Tech_AR_SMG_LMG_WeaponMod5
+    - !append AttachmentSlots.Tech_AR_SMG_LMG_WeaponMod6
+    - !append AttachmentSlots.Tech_Handgun_WeaponMod1
+    - !append AttachmentSlots.Tech_Handgun_WeaponMod2
+    - !append AttachmentSlots.Tech_Handgun_WeaponMod3
+    - !append AttachmentSlots.Tech_Handgun_WeaponMod4
+    - !append AttachmentSlots.Tech_Handgun_WeaponMod5
+    - !append AttachmentSlots.Tech_Handgun_WeaponMod6
+    - !append AttachmentSlots.Tech_Shotgun_WeaponMod1
+    - !append AttachmentSlots.Tech_Shotgun_WeaponMod2
+    - !append AttachmentSlots.Tech_Shotgun_WeaponMod3
+    - !append AttachmentSlots.Tech_Shotgun_WeaponMod4
+    - !append AttachmentSlots.Tech_Shotgun_WeaponMod5
+    - !append AttachmentSlots.Tech_Shotgun_WeaponMod6
+    - !append AttachmentSlots.Tech_Precision_Sniper_Rifle_WeaponMod1
+    - !append AttachmentSlots.Tech_Precision_Sniper_Rifle_WeaponMod2
+    - !append AttachmentSlots.Tech_Precision_Sniper_Rifle_WeaponMod3
+    - !append AttachmentSlots.Tech_Precision_Sniper_Rifle_WeaponMod4
+    - !append AttachmentSlots.Tech_Precision_Sniper_Rifle_WeaponMod5
+    - !append AttachmentSlots.Tech_Precision_Sniper_Rifle_WeaponMod6
+    - !append AttachmentSlots.Tech_Precision_Sniper_Rifle_WeaponMod1_Collectible
+    - !append AttachmentSlots.Tech_Precision_Sniper_Rifle_WeaponMod2_Collectible
+    - !append AttachmentSlots.Tech_Precision_Sniper_Rifle_WeaponMod3_Collectible
+    - !append AttachmentSlots.Tech_Precision_Sniper_Rifle_WeaponMod4_Collectible
+    - !append AttachmentSlots.Tech_Precision_Sniper_Rifle_WeaponMod5_Collectible
+    - !append AttachmentSlots.Tech_Precision_Sniper_Rifle_WeaponMod6_Collectible
+#TECHMOD#==========
+#SMARTMOD#==========
+#SMARTMOD#==========
+#ATTACHMENTSLOTS#==========
+# RangedMod======================================================
